@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv*/
+venv/
+env/
+!src/env/
+
+# Data & model artifacts (fully excluded; .gitkeep retains the empty dirs)
+data/stocks.db
+data/portfolio.db
+data/signals/
+models/
+!models/.gitkeep
+results/
+!results/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# IDE / tooling
+.idea/
+.vscode/
+.claude/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
